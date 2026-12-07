@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "version": "4f19df0a3c6e60e7",
+  "generatedAt": "2026-12-07T14:35:55.186Z",
+  "files": [
+    {
+      "name": "角色-面板.js",
+      "bytes": 22263,
+      "sha256": "1a9bcec55cdcd753a56c86b47f6879e204ba85de07afdf06d912e120b5ab8d33"
+    },
+    {
+      "name": "角色-技能.js",
+      "bytes": 1028283,
+      "sha256": "6e3f3dd13763eed6bb535c2099c304127117da2608f27578fec93de1b33de0d3"
+    },
+    {
+      "name": "声骸-套装.js",
+      "bytes": 9782,
+      "sha256": "f001b8d60c5b00af81028bb2ad5ddae5f2a55d198e04a936228f0132448dbf5e"
+    },
+    {
+      "name": "声骸-首位.js",
+      "bytes": 42120,
+      "sha256": "0cb7037d77608ccecacdc59857057dd77f9a157d28a7e4b9847cbd8aa0677ac4"
+    },
+    {
+      "name": "武器-数据.js",
+      "bytes": 66407,
+      "sha256": "a558d5cced43355604025886743f6ca1fa4d0cb862d280711b2d628239a05640"
+    },
+    {
+      "name": "枚举-声骸.js",
+      "bytes": 5132,
+      "sha256": "d4aadca34a455059110031b266ad36142ef2c01d8cd7b7890b313bcef17e3871"
+    },
+    {
+      "name": "枚举-效应.js",
+      "bytes": 7469,
+      "sha256": "2717541481f2eacc9d7c5fe0f6768d5005ff6693179aed7de460a84b84c6c2d1"
+    },
+    {
+      "name": "枚举-乘区.js",
+      "bytes": 5313,
+      "sha256": "1967b8bce4d98a25bb3032a2bb537d1fcf6d2a0cb22c988a7882c632a46eab8b"
+    },
+    {
+      "name": "增益-BUFFS.js",
+      "bytes": 310283,
+      "sha256": "d8ac583cdd7abfcd2a4461afa3f7c04daa4f4d456b41ca327b8fbd320f8f1762"
+    },
+    {
+      "name": "机制-状态.js",
+      "bytes": 871589,
+      "sha256": "b9864092c988d5b61bcd2a98d2ddd450bb090ac95dd674b0c37530852674ac34"
+    },
+    {
+      "name": "机制-修正.js",
+      "bytes": 10976,
+      "sha256": "4e3e50e18ff22cebdb83cc6b024ef604dfef832770e0127d39415c7deed2901c"
+    },
+    {
+      "name": "方案-预设.js",
+      "bytes": 41095,
+      "sha256": "3c420b6b510e12515ff6932adc60860b4044c862c0f359bb90c63ee1550e5e27"
+    },
+    {
+      "name": "方案-配装.js",
+      "bytes": 29281,
+      "sha256": "f55941f65798d1b8eb56a9794cea9c84d9780c41541b3c2dc7aa1a69db21cf61"
+    },
+    {
+      "name": "效应-倍率.js",
+      "bytes": 4629,
+      "sha256": "ff227748a26c5147ae398304b88aa4eb5d357a1f83df202e0d32565e66524d9c"
+    },
+    {
+      "name": "声骸-推荐.js",
+      "bytes": 28129,
+      "sha256": "571e64621fd1e52377ea211f74489013a2ca3c05c72c2267231c9ede2fb935c7"
+    },
+    {
+      "name": "怪物-数据.js",
+      "bytes": 155977,
+      "sha256": "b8ba09721f003e4005de2a54f256bc544e3a8eb9bb81179e4934da3cf07d138c"
+    }
+  ]
+}

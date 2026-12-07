@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'ww-ui-v2-pwa-'
-const CACHE_VERSION = '1736533feab5'
+const CACHE_VERSION = '588e5fd163a0'
 const CACHE_NAME = `${CACHE_PREFIX}${CACHE_VERSION}`
 const INDEX_URL = new URL('./index.html', self.registration.scope).href
 const PRECACHE_URLS = [
@@ -35,6 +35,8 @@ self.addEventListener('fetch', event => {
   if (request.method !== 'GET') return
   const url = new URL(request.url)
   if (url.origin !== self.location.origin || url.pathname.split('/').includes('api')) return
+  // 数据文件由页面按版本号自行拉取与校验；SW 不缓存，避免旧版本数据长期滞留。
+  if (/(^|\/)data\//.test(url.pathname)) return
 
   if (request.mode === 'navigate') {
     event.respondWith((async () => {
