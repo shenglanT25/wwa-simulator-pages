@@ -64,5 +64,3 @@ window.DATA_ZONES = {
 //   all  = buff 28 + 旁路 3 = 31（= 静态 BUFFS 允许出现的全部 zone）
 window.DATA_ZONES.buff = window.DATA_ZONES.add.concat(window.DATA_ZONES.buffOnly);
 window.DATA_ZONES.all = window.DATA_ZONES.buff.concat(window.DATA_ZONES.sideChannel);
-
-// e2e-verify 1796662686011
