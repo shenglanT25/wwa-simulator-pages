@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "version": "4f19df0a3c6e60e7",
-  "generatedAt": "2026-12-07T16:01:25.702Z",
+  "generatedAt": "2026-12-07T17:04:03.041Z",
   "files": [
     {
       "name": "角色-面板.js",
@@ -83,8 +83,5 @@
       "bytes": 155977,
       "sha256": "b8ba09721f003e4005de2a54f256bc544e3a8eb9bb81179e4934da3cf07d138c"
     }
-  ],
-  "publishedAt": "2026-12-07T16:59:22.043Z",
-  "author": "",
-  "note": "恢复原始数据"
+  ]
 }
