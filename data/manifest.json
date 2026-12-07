@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "4f19df0a3c6e60e7",
+  "version": "d5428eb3a28a6e6e",
   "generatedAt": "2026-12-07T16:01:25.702Z",
   "files": [
     {
@@ -40,8 +40,8 @@
     },
     {
       "name": "枚举-乘区.js",
-      "bytes": 5313,
-      "sha256": "1967b8bce4d98a25bb3032a2bb537d1fcf6d2a0cb22c988a7882c632a46eab8b"
+      "bytes": 5342,
+      "sha256": "42eea2a61ae28617df87cea5d3ac9fba0e170c9925fb53cbd1376d706198fc81"
     },
     {
       "name": "增益-BUFFS.js",
@@ -83,5 +83,8 @@
       "bytes": 155977,
       "sha256": "b8ba09721f003e4005de2a54f256bc544e3a8eb9bb81179e4934da3cf07d138c"
     }
-  ]
+  ],
+  "publishedAt": "2026-12-07T16:58:10.572Z",
+  "author": "e2e",
+  "note": "真实链路验证"
 }
